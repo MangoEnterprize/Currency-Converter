@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter Popup</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <button id="open-btn" class="primary open-trigger">
+    Open Currency Converter
+  </button>
+
+  <dialog id="converter-dialog">
+    <div class="header">
+      <h2>Currency Converter</h2>
+      <button type="button" id="close-btn" class="close-btn" aria-label="Close">×</button>
+    </div>
+
+    <form id="converter-form">
+      <div class="field">
+        <label for="amount">Amount</label>
+        <input id="amount" type="number" min="0" step="any" value="100" required />
+      </div>
+
+      <div class="field">
+        <label for="from-currency">From</label>
+        <select id="from-currency" required></select>
+      </div>
+
+      <div class="field">
+        <label for="to-currency">To</label>
+        <select id="to-currency" required></select>
+      </div>
+
+      <button type="submit" class="primary">Convert</button>
+    </form>
+
+    <div id="result" aria-live="polite">Loading currencies...</div>
+  </dialog>
+
+</body>
+</html>
