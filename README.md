@@ -4,7 +4,7 @@
 
 ## Description
 
-A simple currency converter application. (Description to be expanded based on project specifics).
+A simple currency converter application.
 
 ## Table of Contents
 
